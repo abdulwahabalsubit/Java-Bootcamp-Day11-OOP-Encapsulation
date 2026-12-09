@@ -49,8 +49,7 @@ public class Employee {
     }
 
     public int AnnualSalary() {
-        this.salary *= 12;
-        return this.salary;
+        return this.salary * 12;
     }
 
     public int raisedSalary(int percent) {
